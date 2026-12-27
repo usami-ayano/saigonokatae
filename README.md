@@ -13,3 +13,4 @@
 
 登場する場所・人物は、すべて架空のものです。
 写真の素材は [Poly Haven](https://polyhaven.com/)、足音などの音の一部は [Freesound](https://freesound.org/) の、どちらも自由に使えるもの（CC0）です。
+
